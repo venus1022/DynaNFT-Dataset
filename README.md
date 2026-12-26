@@ -117,10 +117,3 @@ is not an anonymized dataset. NFT descriptions are modeling inputs and should
 not be treated as independently verified statements of asset value. The package
 does not include private API credentials or account configuration.
 
-## Attribution and distribution
-
-This package does not assign a new license to third-party source material.
-Source attribution and redistribution terms must be retained when making a
-repository release. A dataset DOI has not yet been assigned. After publication
-in a data repository, use that record's citation and DOI; do not invent a DOI or
-claim that the associated manuscript has already been accepted.
