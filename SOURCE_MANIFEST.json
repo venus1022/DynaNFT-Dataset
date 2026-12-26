@@ -1,0 +1,67 @@
+{
+  "dataset": "NFT-dense-200-mix",
+  "source_label": "server",
+  "created_utc": "2026-12-26T06:33:56.560805+00:00",
+  "files": [
+    {
+      "name": "NFT-dense-200-mix.train.inter",
+      "bytes": 429002,
+      "sha256": "680f09f99a32abd68af22933d213a9143a0ef01b71c9783f74347804394801dd"
+    },
+    {
+      "name": "NFT-dense-200-mix.valid.inter",
+      "bytes": 99826,
+      "sha256": "840851ef155b3756c41f895e8cc2181841de85c4a0ca77bfece6fa568513d4cb"
+    },
+    {
+      "name": "NFT-dense-200-mix.test.inter",
+      "bytes": 109933,
+      "sha256": "1a928b6ae6c1b85e5f5d158bd40a03790e7c5fec0244a37f0df98de6b3bf64c4"
+    },
+    {
+      "name": "NFT-dense-200-mix.random",
+      "bytes": 100705,
+      "sha256": "7af7bf3d7ca5d91480081753b44bfa9956f35bdc5b0175cb1a162d9d57cf2554"
+    },
+    {
+      "name": "NFT-dense-200-mix.random20",
+      "bytes": 202152,
+      "sha256": "4946f9d367248d301d008756ee08ea78996365f121857163545532c1a758f0c3"
+    },
+    {
+      "name": "NFT-dense-200-mix.random50",
+      "bytes": 507059,
+      "sha256": "c06d6d3815b3b8c121d29cd37e929b8aef050946bbb24429871d5444c8857d97"
+    },
+    {
+      "name": "NFT.item",
+      "bytes": 1687432,
+      "sha256": "828741012dbb548a92d76c810e243b4eabcea55a29462a6ec59b537405cb60c2"
+    },
+    {
+      "name": "rarity_map.csv",
+      "bytes": 66082,
+      "sha256": "c8ed0e902947f38e10b8de5a4d972fe2cb1e7dab5b22220b8684fa0ef85f7042"
+    },
+    {
+      "name": "collection_floor_prices.csv",
+      "bytes": 25773436,
+      "sha256": "e050cacdcbfe5593498e288e92bf76b55f9947fa2e2116ee4f6030af4459b550"
+    },
+    {
+      "name": "user_sell_records_api.csv",
+      "bytes": 310134,
+      "sha256": "205aa53d63fe6c7e2be30e66d9b20af34c4655ac7c76d01075db89a2533a363e"
+    },
+    {
+      "name": "user_sell_records_train_visible.csv",
+      "bytes": 246747,
+      "sha256": "ad8ab8a0a05b80ebc151c29c32170d25253387df562d0294460405fd8533d077"
+    },
+    {
+      "name": "user_full_history.csv",
+      "bytes": 17040336,
+      "sha256": "0e5ff0665b93bac067f470131219470d9a2b16cbdd917af4b3246a2a72546e55"
+    }
+  ]
+}
