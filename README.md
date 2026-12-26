@@ -2,19 +2,11 @@
 
 ## Scope and version
 
-This package contains the existing server **NFT-dense-200-mix** benchmark snapshot
+This package contains the existing **NFT-dense-200-mix** benchmark 
 for *Beyond Preference: A Dynamic Decision-aware Agent Learning Framework for NFT Recommendation*.
 It includes the main ranking protocol, nested candidate-size robustness sets,
 and auxiliary transaction, rarity, market, and item-description inputs.
 This is a data package, not the complete training software or a set of model outputs.
-
-**Version status:** the main split statistics match the reported benchmark.
-The packaged training-visible transaction cache-source tag is `6cacdff7e47a7467`;
-the tag recorded for the previous server analysis is `6cacdff7e47a7467`.
-These tags match.
-The package records the supplied input snapshot. Historical experiment inputs
-must be identified separately from current files. See `PROVENANCE.md` for the
-comparison with the previously reported five-seed cache-source tag.
 
 ## Dataset statistics
 
